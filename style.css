@@ -1,0 +1,140 @@
+body{
+	background-image: url("apple3.png");
+	background-repeat: no-repeat;
+	background-size: cover;
+}
+
+header{
+	text-align: center;
+	color: white;
+	font-size: 35px;
+	font-family: "Hammersmith One";
+}
+
+.nav{
+	text-align: center;
+}
+
+.nav a{
+	text-decoration: none;
+	color: white;
+	padding: 20px;
+	font-size: 25px;
+}
+
+.a1:hover{
+	background-color: black;
+	
+}
+h2{
+	text-align: center;
+	color: white;
+}
+
+.nev{
+	text-align: center;
+	font-size: 20px;
+	color: white;
+	padding: 50px;
+	font-family: Khand;
+}
+
+.p2{
+	padding: 70px;
+}
+
+.h2a{
+	font-family: "Hammersmith One";
+	font-size: 35px;
+}
+
+.p3{
+	padding: 20px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+}
+
+.p4{
+	padding: 20px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+}
+
+.p5{
+	padding: 20px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+}
+
+.p6{
+	padding: 20px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+}
+
+.a1{
+	font-size: 20px;
+	padding: 20px;
+}
+
+.p7{
+	padding: 10px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 30px;
+}
+
+.nuv a{
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+	text-decoration: underline;
+}
+
+label{
+	padding: 20px;
+	text-align: center;
+	color: white;
+	font-family: Khand;
+	font-size: 20px;
+}
+
+textarea{
+	border-radius: 10px;
+}
+
+.inp1{
+	border-radius: 5px;
+	font-size: 20px;
+	background-color: gray;
+	color: white;
+	padding: 15px;
+}
+
+img{
+	width: 200px;
+	height: 230px;
+	padding: 31px;
+	border-radius: 60px;
+}
+
+p{
+	color: white;
+	font-family: Khand;
+}	
+
+footer{
+	background-color: white;
+	color: black;
+	padding: 10px;
+	font-size: 20px;
+}
